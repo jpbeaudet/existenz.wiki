@@ -5,8 +5,7 @@
 
 --------------
 
-* add plaveholder field in companies for legalities ( canadian company number, banking info)
-* make a separate create company page with will carousel - first from important data(base form + legalities no validation), second asset chart and creation form, three company profile with skip option and finally a placeholder legal terms of services for the user to mandatory read and accept
+* make a separate create company page with will carousel - first from important data(base form + legalities ( canadian company number, banking info) no validation), second asset chart and creation form, three company profile with skip option and finally a placeholder legal terms of services for the user to mandatory read and accept
 
 -----------------
 

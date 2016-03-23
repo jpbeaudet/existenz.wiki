@@ -1,6 +1,6 @@
 ## To get to the full transaction process :  
 
-* connect the information of companies(wallet shares ect) in the manage company page (only accesible by admin
+* ~~connect the information of companies(wallet shares ect) in the manage company page (only accesible by admin)~~
 * connect the user wallet information in my wallet page
 hr
 * add plaveholder field in companies for legalities ( canadian company number, banking info)

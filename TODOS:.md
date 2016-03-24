@@ -12,6 +12,7 @@
 * add the otion to create asset in manage projects if asset dooes not exist yet
 * create asset and issue asset ( add in form, and on create company with the create asset form)
 * connect the asset information in the manage assets page(to create from asset value in manage companies)
+* Add asset value total and remaining with a invest button
 * implement a colored coin explorer for users
 * implement the tx collection for each transaction
 * implement a confirmation procedure for the transaction before activating the shares(kind of pending status mode)
